@@ -1,0 +1,212 @@
+.gym-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e9ecef;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.gym-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+}
+
+.gym-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.gym-name {
+  margin: 0;
+  color: #333;
+  font-size: 20px;
+  font-weight: 700;
+  flex: 1;
+  min-width: 200px;
+}
+
+.gym-rating {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.star {
+  color: #ffd700;
+  font-size: 16px;
+}
+
+.star.empty {
+  color: #ddd;
+}
+
+.star.half {
+  background: linear-gradient(90deg, #ffd700 50%, #ddd 50%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.rating-number {
+  font-size: 14px;
+  color: #666;
+  margin-left: 5px;
+}
+
+.gym-info {
+  margin-bottom: 20px;
+}
+
+.gym-info p {
+  margin: 8px 0;
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  color: #555;
+}
+
+.gym-info .icon {
+  margin-right: 8px;
+  font-size: 16px;
+}
+
+.gym-address {
+  font-weight: 500;
+}
+
+.activities-section {
+  margin-bottom: 20px;
+}
+
+.activities-section h4 {
+  margin: 0 0 15px 0;
+  color: #333;
+  font-size: 16px;
+  font-weight: 600;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 5px;
+}
+
+.activity-group {
+  margin-bottom: 15px;
+  background: #f8f9fa;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.activity-name {
+  margin: 0 0 10px 0;
+  color: #007bff;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.schedules-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.schedule-item {
+  background: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  border: 1px solid #e9ecef;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.schedule-item .day {
+  font-weight: 600;
+  color: #333;
+}
+
+.schedule-item .time {
+  color: #666;
+  font-weight: 500;
+}
+
+.gym-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.action-btn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.maps-btn {
+  background-color: #28a745;
+  color: white;
+}
+
+.maps-btn:hover {
+  background-color: #218838;
+  text-decoration: none;
+  color: white;
+}
+
+.paselibre-btn {
+  background-color: #007bff;
+  color: white;
+}
+
+.paselibre-btn:hover {
+  background-color: #0056b3;
+  text-decoration: none;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .gym-card {
+    padding: 15px;
+  }
+  
+  .gym-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .gym-name {
+    font-size: 18px;
+    min-width: auto;
+  }
+  
+  .schedules-list {
+    flex-direction: column;
+    gap: 6px;
+  }
+  
+  .schedule-item {
+    justify-content: space-between;
+  }
+  
+  .gym-actions {
+    flex-direction: column;
+  }
+  
+  .action-btn {
+    text-align: center;
+    justify-content: center;
+  }
+}
